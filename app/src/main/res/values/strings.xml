@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">Assignment</string>
+    <string name="crashlytics_title">Crashlytics</string>
+    <string name="crashlytics_setup">Crashlytics Setup</string>
+    <string name="ready_text">Ready for testing</string>
+    <string name="subtitle">Monitor and test your app stability</string>
+    <string name="fatal_crash">Fatal Crash</string>
+    <string name="non_fatal">Non-Fatal Error</string>
+    <string name="test_fatal">Test Fatal Crash</string>
+    <string name="non_fatal_desc">Record an exception without closing the application.</string>
+    <string name="test_non_fatal">Test Non-Fatal Error</string>
+    <string name="test_scenario">Test_Scenarios</string>
+    <string name ="powered_by">Powered by Firebase Crashlytics</string>
+    <string name="fatal_desc">Simulate an app crash and test how Crashlytics records fatal exceptions.</string>
 </resources>
