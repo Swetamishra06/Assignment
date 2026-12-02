@@ -100,7 +100,7 @@ fun CrashlyticsScreen(
 
             )
 
-        // Fatal Crash Card
+        // Fatal Card
         TestCard(
 
             title = stringResource(R.string.fatal_crash),
@@ -111,7 +111,7 @@ fun CrashlyticsScreen(
             modifier = Modifier.size(15.dp)
         )
 
-        // Non-Fatal Error Card
+        // Non-Fatal Card
         TestCard(
             title = stringResource(R.string.non_fatal),
             description = stringResource(R.string.non_fatal_desc),
@@ -177,7 +177,7 @@ fun TestCard(
 
                 Text(
                     text = title,
-                    color = Color.White,
+                    color = colorResource(R.color.white),
                     fontSize = 18.sp,
                     fontWeight = FontWeight.Bold
                 )
@@ -185,7 +185,7 @@ fun TestCard(
 
             Text(
                 text = description,
-                color = Color.LightGray,
+                color = colorResource(R.color.white),
                 fontSize = 13.sp,
                 lineHeight = 20.sp
             )
