@@ -122,11 +122,11 @@ Firebase Crashlytics helps developers:
 <img width="1502" height="752" alt="image" src="https://github.com/user-attachments/assets/760fcc05-f967-422d-a980-fa0616f4fd21" />
 <img width="1493" height="815" alt="image" src="https://github.com/user-attachments/assets/21c14dec-5a5f-40c2-bf4b-b270b9b080fc" />
 
-##  Download APK
+## Download APK
 
-You can download and install the application using the APK below.
+The latest debug APK is available named - app-debug.apk : 
 
-**Installation:**
+To test the application:
 1. Download the APK.
-2. Open it on your Android device.
-4. Install and launch the application.
+2. Install it on an Android device.
+3. Launch the application and explore the Crashlytics functionality.
